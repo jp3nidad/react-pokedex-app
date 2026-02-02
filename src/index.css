@@ -28,4 +28,10 @@
   img {
     @apply block max-w-full;
   }
+
+  select,
+  option {
+    color: #0b1220;
+    background-color: #ffffff;
+  }
 }
